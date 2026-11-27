@@ -1,0 +1,8 @@
+﻿transaction_id,description,amount,status
+101,Venda de equipamento,50000,Pago
+102,Venda de software,40000,Pago
+103,Contrato de serviço,35000,Pago
+104,Venda de licença,18500,Pago
+104,Lançamento adicional da transação 104,2000,Pago
+105,Pedido cancelado,2500,Cancelado
+106,Pedido estornado,2000,Estornado

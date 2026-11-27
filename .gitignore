@@ -1,0 +1,29 @@
+
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Configurações locais
+.env
+.streamlit/secrets.toml
+
+# Configurações do editor
+.vscode/
+
+# Arquivos temporários
+*.log
+.DS_Store
+Thumbs.db
+
+# Dados processados temporários
+data/processed/*
+!data/processed/.gitkeep
+
+# Arquivos auxiliares gerados pelos testes
+data/input/relatorio_teste.csv
+data/input/relatorio_teste.xlsx

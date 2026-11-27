@@ -1,0 +1,5 @@
+﻿transaction_id,description,amount,status
+101,Venda de equipamento,50000,Pago
+102,Venda de software,40000,Pago
+103,Contrato de serviço,35000,Pago
+104,Venda de licença,18500,Pago

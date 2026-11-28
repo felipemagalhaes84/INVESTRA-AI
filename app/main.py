@@ -1,6 +1,18 @@
 
+import sys
+from pathlib import Path
+
 import streamlit as st
 import pandas as pd
+
+# =====================================================
+# CONFIGURAÇÃO DO CAMINHO DOS MÓDULOS
+# =====================================================
+
+ROOT_DIR = Path(__file__).resolve().parents[1]
+
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
 
 from modules.data_loader import load_report
 from modules.data_cleaning import clean_report
